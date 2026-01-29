@@ -3,9 +3,7 @@ using namespace std;
 
 int Display(int num1, int num2){
   int value = num1+num2;
-  return value;
-
-}
+  return value;}
 
 int main() {
   int result = Display(30,42);
